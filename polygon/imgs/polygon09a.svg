@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342.26 228.28">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #ff601b;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        font-size: 20px;
+      }
+
+      .cls-4, .cls-5 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+      }
+
+      .cls-5 {
+        font-size: 25px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #000;
+      }
+
+      .cls-3 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <rect class="cls-2" x="1" y="1" width="199.48" height="199.48"/>
+      <rect class="cls-2" x="200.48" y="59.7" width="140.78" height="140.78"/>
+      <text class="cls-4" transform="translate(77.65 222.66)"><tspan x="0" y="0">8cm</tspan></text>
+      <text class="cls-4" transform="translate(247.9 222.66)"><tspan x="0" y="0">6cm</tspan></text>
+      <polygon class="cls-3" points="200.48 1 200.48 59.7 241.91 59.7 200.48 1"/>
+      <polygon class="cls-3" points="341.26 200.48 241.91 59.7 200.48 59.7 200.48 200.48 341.26 200.48"/>
+      <polygon class="cls-3" points="1 1 200.48 1 200.48 200.48 1 1"/>
+      <polygon class="cls-1" points="1 1 200.48 1 200.48 200.48 1 1"/>
+      <polygon class="cls-1" points="200.48 1 341.26 200.48 200.48 200.48 200.48 1"/>
+      <text class="cls-5" transform="translate(135.43 75.83)"><tspan x="0" y="0">①</tspan></text>
+      <text class="cls-5" transform="translate(208.5 72.99)"><tspan x="0" y="0">②</tspan></text>
+    </g>
+  </g>
+</svg>

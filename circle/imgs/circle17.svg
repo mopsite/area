@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233.13 233.13">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-3 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <rect class="cls-3" x="58.78" y="58.78" width="115.56" height="115.56"/>
+      <rect class="cls-2" x="116.56" y="1" width="115.56" height="115.56" rx="57.78" ry="57.78"/>
+      <rect class="cls-2" x="1" y="1" width="115.56" height="115.56" rx="57.78" ry="57.78"/>
+      <rect class="cls-2" x="116.56" y="116.56" width="115.56" height="115.56" rx="57.78" ry="57.78"/>
+      <rect class="cls-2" x="1" y="116.56" width="115.56" height="115.56" rx="57.78" ry="57.78"/>
+      <rect class="cls-1" x="58.78" y="58.78" width="115.56" height="115.56"/>
+      <circle cx="174.35" cy="58.78" r="2.99"/>
+      <circle cx="174.35" cy="174.35" r="2.99"/>
+      <circle cx="58.78" cy="58.78" r="2.99"/>
+      <circle cx="58.78" cy="174.35" r="2.99"/>
+      <text class="cls-4" transform="translate(93.81 168.43)"><tspan x="0" y="0">4cm</tspan></text>
+    </g>
+  </g>
+</svg>

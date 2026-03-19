@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283.94 228.77">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-3 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <rect class="cls-1" x="1" y="1" width="226.77" height="226.77"/>
+      <circle class="cls-1" cx="199.43" cy="199.43" r="28.35"/>
+      <g>
+        <g>
+          <line class="cls-2" x1="237.77" y1="1" x2="255.63" y2="1"/>
+          <line class="cls-2" x1="246.7" y1="1" x2="246.7" y2="85.32"/>
+        </g>
+        <g>
+          <line class="cls-2" x1="237.77" y1="227.77" x2="255.63" y2="227.77"/>
+          <line class="cls-2" x1="246.7" y1="227.77" x2="246.7" y2="143.46"/>
+        </g>
+        <text class="cls-3" transform="translate(237.77 124.09)"><tspan x="0" y="0">8cm</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>

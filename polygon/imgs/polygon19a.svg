@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398.44 225.66">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff601b;
+        opacity: .5;
+      }
+
+      .cls-2 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #000;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        fill: #29abe2;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #ff601b;
+        stroke-dasharray: 4.99 4.99;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <rect class="cls-3" x="100.11" y="1" width="198.22" height="198.22"/>
+      <rect class="cls-3" x="1" y="100.11" width="99.11" height="99.11"/>
+      <rect class="cls-3" x="298.33" y="100.11" width="99.11" height="99.11"/>
+      <polygon class="cls-4" points="397.44 199.22 298.33 133.15 298.33 174.44 397.44 199.22"/>
+      <polygon class="cls-4" points="100.11 1 298.33 133.15 298.33 174.44 100.11 124.89 100.11 1"/>
+      <polygon class="cls-4" points="1 100.11 100.11 124.89 100.11 100.11 1 100.11"/>
+      <polygon class="cls-4" points="100.11 1 100.11 100.11 1 100.11 100.11 1"/>
+      <text class="cls-2" transform="translate(27.75 220.03)"><tspan x="0" y="0">4cm</tspan></text>
+      <text class="cls-2" transform="translate(329.18 220.03)"><tspan x="0" y="0">4cm</tspan></text>
+      <text class="cls-2" transform="translate(176.02 220.03)"><tspan x="0" y="0">8cm</tspan></text>
+      <polyline class="cls-5" points="100.11 1 1 1 1 100.11"/>
+      <polyline class="cls-5" points="298.33 1 397.44 1 397.44 100.11"/>
+      <polygon class="cls-1" points="397.44 1 397.44 199.22 100.11 1 397.44 1"/>
+      <polygon class="cls-1" points="1 1 100.11 1 1 100.11 1 1"/>
+      <polygon class="cls-1" points="1 100.11 397.44 199.22 1 199.22 1 100.11"/>
+    </g>
+  </g>
+</svg>

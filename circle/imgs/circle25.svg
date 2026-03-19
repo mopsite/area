@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330.65 199.32">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #29abe2;
+      }
+
+      .cls-3 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <path class="cls-2" d="M32.45,172.93h0C-4.51,142.28-9.63,87.46,21.02,50.49h0c30.65-36.97,85.47-42.09,122.44-11.43h0S32.45,172.93,32.45,172.93Z"/>
+      <path class="cls-2" d="M305.43,173.35h0c37.09-44.73,30.89-111.05-13.83-148.13h0c-44.73-37.09-111.05-30.89-148.13,13.83h0s161.97,134.3,161.97,134.3Z"/>
+      <path class="cls-1" d="M32.45,173.35h0c0-75.38,61.11-136.49,136.49-136.49h0c75.38,0,136.49,61.11,136.49,136.49h0s-272.97,0-272.97,0Z"/>
+      <polygon class="cls-1" points="305.43 173.35 143.46 39.05 32.45 172.93 305.43 173.35"/>
+      <text class="cls-3" transform="translate(88.72 127.55)"><tspan x="0" y="0">3cm</tspan></text>
+      <text class="cls-3" transform="translate(185.78 127.55)"><tspan x="0" y="0">4cm</tspan></text>
+      <text class="cls-3" transform="translate(139.2 193.7)"><tspan x="0" y="0">5cm</tspan></text>
+    </g>
+  </g>
+</svg>

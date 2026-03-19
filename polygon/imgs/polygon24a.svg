@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488.22 214.65">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-2 {
+        stroke: #000;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #29abe2;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #ff601b;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-2" points="51.2 1 237.81 1 237.81 80.87 51.2 1"/>
+      <polygon class="cls-3" points="487.22 187.61 237.81 187.61 237.81 80.87 487.22 187.61"/>
+      <polygon class="cls-4" points="237.81 80.87 237.81 187.61 51.2 187.61 51.2 1 237.81 80.87"/>
+      <text class="cls-1" transform="translate(126.37 209.02)"><tspan x="0" y="0">6cm</tspan></text>
+      <text class="cls-1" transform="translate(0 98)"><tspan x="0" y="0">6cm</tspan></text>
+      <text class="cls-1" transform="translate(326.56 209.02)"><tspan x="0" y="0">8cm</tspan></text>
+      <text class="cls-1" transform="translate(271.27 149.87)"><tspan x="0" y="0">甲</tspan></text>
+      <text class="cls-1" transform="translate(192.97 40.93)"><tspan x="0" y="0">乙</tspan></text>
+    </g>
+  </g>
+</svg>

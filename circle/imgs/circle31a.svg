@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315.84 175.22">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #29abe2;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #ff601b;
+        stroke-dasharray: 7;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <path class="cls-1" d="M100.87,48.2l-49.29-24.64v123.23c0-40.31,19.36-76.11,49.29-98.59Z"/>
+      <path class="cls-2" d="M174.82,23.56H51.58l49.29,24.64c20.6-15.47,46.2-24.64,73.94-24.64Z"/>
+      <path class="cls-1" d="M174.82,23.56c68.06,0,123.23,55.17,123.23,123.23V23.56h-123.23Z"/>
+      <path class="cls-1" d="M51.58,146.79h246.47L100.87,48.2c-29.93,22.48-49.29,58.27-49.29,98.59Z"/>
+      <path class="cls-2" d="M174.82,23.56h0c-27.75,0-53.35,9.17-73.94,24.64l197.18,98.59h0c0-68.06-55.17-123.23-123.23-123.23Z"/>
+      <text class="cls-4" transform="translate(0 97.5)"><tspan x="0" y="0">5cm</tspan></text>
+      <text class="cls-4" transform="translate(160.07 168.42)"><tspan x="0" y="0">10cm</tspan></text>
+      <text class="cls-4" transform="translate(40.59 17.19)"><tspan x="0" y="0">A</tspan></text>
+      <text class="cls-4" transform="translate(298.05 17.19)"><tspan x="0" y="0">B</tspan></text>
+      <text class="cls-4" transform="translate(299.35 169.6)"><tspan x="0" y="0">C</tspan></text>
+      <text class="cls-4" transform="translate(44.45 169.6)"><tspan x="0" y="0">D</tspan></text>
+      <line class="cls-3" x1="298.05" y1="146.79" x2="174.82" y2="23.56"/>
+      <line class="cls-3" x1="174.82" y1="23.56" x2="174.82" y2="146.79"/>
+      <text class="cls-4" transform="translate(167.44 17.19)"><tspan x="0" y="0">E</tspan></text>
+      <text class="cls-4" transform="translate(157.07 141.35)"><tspan x="0" y="0">F</tspan></text>
+      <text class="cls-4" transform="translate(181.42 85.17)"><tspan x="0" y="0">O</tspan></text>
+    </g>
+  </g>
+</svg>

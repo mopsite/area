@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315.25 219.51">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #000;
+        stroke-linecap: round;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        fill: #ff601b;
+        opacity: .5;
+      }
+
+      .cls-2 {
+        fill: #29abe2;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #ff601b;
+        stroke-dasharray: 7;
+      }
+
+      .cls-5 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-2" points="298.43 80.68 185.05 23.99 185.05 80.68 298.43 80.68"/>
+      <path class="cls-1" d="M185.04,23.99H14.97v170.08C14.97,100.14,91.11,23.99,185.04,23.99Z"/>
+      <polygon class="cls-1" points="14.97 194.07 14.97 194.07 185.05 194.07 185.05 126.04 14.97 194.07"/>
+      <path class="cls-2" d="M185.05,80.68V23.99h0C91.11,23.99,14.97,100.14,14.97,194.07l170.08-68.03v-45.35Z"/>
+      <polygon class="cls-2" points="185.05 126.04 298.43 80.68 185.05 80.68 185.05 126.04"/>
+      <polygon class="cls-1" points="185.05 126.04 185.05 194.07 298.43 194.07 298.43 80.68 185.05 126.04"/>
+      <text class="cls-5" transform="translate(178.14 17.19)"><tspan x="0" y="0">A</tspan></text>
+      <text class="cls-5" transform="translate(176.42 213.89)"><tspan x="0" y="0">B</tspan></text>
+      <text class="cls-5" transform="translate(297.75 212.27)"><tspan x="0" y="0">C</tspan></text>
+      <text class="cls-5" transform="translate(298.84 86.72)"><tspan x="0" y="0">D</tspan></text>
+      <text class="cls-5" transform="translate(191.11 142.77)"><tspan x="0" y="0">F</tspan></text>
+      <text class="cls-5" transform="translate(0 212.95)"><tspan x="0" y="0">E</tspan></text>
+      <polygon class="cls-3" points="14.97 194.07 298.43 80.68 298.43 194.07 14.97 194.07"/>
+      <polygon class="cls-3" points="185.05 23.99 298.43 80.68 298.43 194.07 185.05 194.07 185.05 23.99"/>
+      <polygon class="cls-4" points="185.05 126.04 298.43 80.68 298.43 194.07 185.05 194.07 185.05 126.04"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214.22 239.95">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff601b;
+        opacity: .5;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke: #000;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+
+      .cls-5 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <path class="cls-3" d="M1.01,1v212.21h212.19C96.02,213.2,1.01,118.19,1.01,1Z"/>
+      <path class="cls-3" d="M1,1h0s0,0,0,0c117.2,0,212.21,95.01,212.21,212.21V1H1Z"/>
+      <path class="cls-1" d="M1,1h0l212.21,212.21C213.21,96.01,118.2,1,1,1Z"/>
+      <path class="cls-4" d="M1.01,1c0,117.19,95,212.2,212.19,212.21h.01L1.01,1h0Z"/>
+      <g>
+        <line class="cls-2" x1="1.01" y1="217.57" x2="1.01" y2="238.86"/>
+        <line class="cls-2" x1="1" y1="228.21" x2="72.89" y2="228.21"/>
+      </g>
+      <g>
+        <line class="cls-2" x1="213.21" y1="217.57" x2="213.21" y2="238.86"/>
+        <line class="cls-2" x1="213.22" y1="228.21" x2="141.33" y2="228.21"/>
+      </g>
+      <text class="cls-5" transform="translate(84.23 234.33)"><tspan x="0" y="0">6cm</tspan></text>
+    </g>
+  </g>
+</svg>

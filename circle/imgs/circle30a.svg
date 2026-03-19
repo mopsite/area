@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 328.32 242.86">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 2px;
+      }
+
+      .cls-1, .cls-2, .cls-4 {
+        stroke: #000;
+      }
+
+      .cls-2 {
+        fill: #29abe2;
+      }
+
+      .cls-3 {
+        stroke: #ff601b;
+        stroke-dasharray: 7;
+      }
+
+      .cls-3, .cls-4 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-5 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-2" points="212.85 25.56 19.59 25.56 212.85 89.98 212.85 25.56"/>
+      <polygon class="cls-1" points="212.85 89.98 19.59 25.56 19.59 218.82 116.22 218.82 212.85 170.5 212.85 89.98"/>
+      <polygon class="cls-2" points="116.22 218.82 212.85 218.82 212.85 170.5 116.22 218.82"/>
+      <path class="cls-2" d="M309.48,122.19c0-53.37-43.26-96.63-96.63-96.63v64.42l96.63,32.21Z"/>
+      <polygon class="cls-1" points="212.85 170.5 309.48 122.19 212.85 89.98 212.85 170.5"/>
+      <path class="cls-2" d="M212.85,170.5v48.32c53.37,0,96.63-43.26,96.63-96.63h0s-96.63,48.31-96.63,48.31Z"/>
+      <text class="cls-5" transform="translate(0 19.19)"><tspan x="0" y="0">A</tspan></text>
+      <text class="cls-5" transform="translate(0 237.23)"><tspan x="0" y="0">B</tspan></text>
+      <text class="cls-5" transform="translate(206.36 237.23)"><tspan x="0" y="0">C</tspan></text>
+      <text class="cls-5" transform="translate(107.16 237.23)"><tspan x="0" y="0">Q</tspan></text>
+      <text class="cls-5" transform="translate(313.16 130.24)"><tspan x="0" y="0">P</tspan></text>
+      <text class="cls-5" transform="translate(215.85 19.19)"><tspan x="0" y="0">D</tspan></text>
+      <g>
+        <line class="cls-4" x1="19.59" y1="4.11" x2="19.59" y2="20.13"/>
+        <line class="cls-4" x1="19.59" y1="12.12" x2="83.11" y2="12.12"/>
+      </g>
+      <g>
+        <line class="cls-4" x1="212.85" y1="4.11" x2="212.85" y2="20.13"/>
+        <line class="cls-4" x1="212.85" y1="12.12" x2="149.33" y2="12.12"/>
+      </g>
+      <text class="cls-5" transform="translate(87.11 17.19)"><tspan x="0" y="0">10cm</tspan></text>
+      <line class="cls-3" x1="212.85" y1="25.56" x2="309.48" y2="122.19"/>
+      <line class="cls-3" x1="212.85" y1="218.82" x2="309.48" y2="122.19"/>
+    </g>
+  </g>
+</svg>

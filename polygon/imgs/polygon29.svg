@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 233.15 232.97">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #000;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-2" points="1 1.76 39.39 87.2 231.26 1 1 1.76"/>
+      <polygon class="cls-2" points="232.15 231.21 193.76 145.77 1.89 231.97 232.15 231.21"/>
+      <polygon class="cls-2" points="1.89 231.97 87.31 193.54 1 1.72 1.89 231.97"/>
+      <polygon class="cls-2" points="231.26 1 145.84 39.44 232.15 231.26 231.26 1"/>
+      <polygon class="cls-1" points="145.84 39.44 193.76 145.77 87.31 193.54 39.39 87.2 145.84 39.44"/>
+    </g>
+  </g>
+</svg>

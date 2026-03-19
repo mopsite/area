@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 301.13 255.43">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #29abe2;
+      }
+
+      .cls-3 {
+        fill: none;
+      }
+
+      .cls-4 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <path class="cls-2" d="M251.98,142.26l-66.03-106.96h-92.47c0,51.07-41.4,92.47-92.47,92.47h0v.28c2.26-.17,4.54-.28,6.84-.28h0c51.07,0,92.47,41.4,92.47,92.47h108.84c0-32.79,17.08-61.57,42.82-77.99Z"/>
+      <path class="cls-1" d="M7.84,127.77h0c-2.3,0-4.58.11-6.84.28v92.19h99.32c0-51.07-41.4-92.47-92.47-92.47Z"/>
+      <path class="cls-1" d="M184.44,127.77h0c18.28,0,35.31-5.33,49.66-14.48l-48.15-77.99h-93.98c0,51.07,41.4,92.47,92.47,92.47Z"/>
+      <path class="cls-1" d="M209.16,220.25h90.96l-48.15-77.99c-25.73,16.42-42.82,45.2-42.82,77.99Z"/>
+      <path class="cls-1" d="M93.47,35.3H1v92.47h0c51.07,0,92.47-41.4,92.47-92.47Z"/>
+      <g>
+        <line class="cls-3" x1="1" y1="1" x2="1" y2="29.08"/>
+        <line class="cls-3" x1="1" y1="15.04" x2="50.66" y2="15.04"/>
+      </g>
+      <g>
+        <line class="cls-3" x1="185.87" y1="1" x2="185.87" y2="29.08"/>
+        <line class="cls-3" x1="185.87" y1="15.04" x2="136.21" y2="15.04"/>
+      </g>
+      <text class="cls-4" transform="translate(73.02 19.57)"><tspan x="0" y="0">4cm</tspan></text>
+      <text class="cls-4" transform="translate(123.78 248.25)"><tspan x="0" y="0">7cm</tspan></text>
+      <g>
+        <line class="cls-3" x1="1" y1="226.35" x2="1" y2="254.43"/>
+        <line class="cls-3" x1="1" y1="240.39" x2="90.66" y2="240.39"/>
+      </g>
+      <g>
+        <line class="cls-3" x1="299.47" y1="226.35" x2="299.47" y2="254.43"/>
+        <line class="cls-3" x1="299.47" y1="240.39" x2="209.81" y2="240.39"/>
+      </g>
+    </g>
+  </g>
+</svg>

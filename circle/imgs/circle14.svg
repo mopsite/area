@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 473.85 260.94">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-3 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-3" points="472.85 230.05 65.98 230.05 65.98 26.62 269.42 26.62 472.85 230.05"/>
+      <path class="cls-2" d="M65.98,26.62h203.43c0,112.28-91.16,203.43-203.43,203.43h0V26.62h0Z"/>
+      <polyline class="cls-2" points="65.98 42.99 83.17 42.99 83.17 26.62"/>
+      <text class="cls-1" transform="translate(0 135.13)"><tspan x="0" y="0">10cm</tspan></text>
+      <text class="cls-1" transform="translate(134.03 17.19)"><tspan x="0" y="0">10cm</tspan></text>
+      <text class="cls-1" transform="translate(238.71 255.31)"><tspan x="0" y="0">20cm</tspan></text>
+    </g>
+  </g>
+</svg>

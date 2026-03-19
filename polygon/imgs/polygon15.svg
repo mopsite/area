@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 279.46 281.06">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: none;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke: #000;
+        stroke-linejoin: round;
+      }
+
+      .cls-1, .cls-3, .cls-4 {
+        stroke-width: 2px;
+      }
+
+      .cls-5 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 13px;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-4 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-3" points="172.9 248.39 106.56 248.39 76.56 48.9 202.9 48.9 172.9 248.39"/>
+      <polygon class="cls-4" points="139.73 248.39 139.73 248.39 106.56 48.9 172.9 48.9 139.73 248.39"/>
+      <polygon class="cls-4" points="202.9 48.9 172.9 248.39 278.46 248.39 202.9 48.9"/>
+      <polygon class="cls-4" points="76.56 48.9 106.56 248.39 1 248.39 76.56 48.9"/>
+      <g>
+        <rect x="138.73" y="48.9" width="2" height="2.5"/>
+        <path d="M140.73,240.9h-2v-4.99h2v4.99ZM140.73,230.92h-2v-4.99h2v4.99ZM140.73,220.95h-2v-4.99h2v4.99ZM140.73,210.98h-2v-4.99h2v4.99ZM140.73,201h-2v-4.99h2v4.99ZM140.73,191.03h-2v-4.99h2v4.99ZM140.73,181.06h-2v-4.99h2v4.99ZM140.73,171.08h-2v-4.99h2v4.99ZM140.73,161.11h-2v-4.99h2v4.99ZM140.73,151.14h-2v-4.99h2v4.99ZM140.73,141.16h-2v-4.99h2v4.99ZM140.73,131.19h-2v-4.99h2v4.99ZM140.73,121.22h-2v-4.99h2v4.99ZM140.73,111.24h-2v-4.99h2v4.99ZM140.73,101.27h-2v-4.99h2v4.99ZM140.73,81.32h-2v-4.99h2v4.99ZM140.73,71.35h-2v-4.99h2v4.99ZM140.73,61.38h-2v-4.99h2v4.99Z"/>
+        <rect x="138.73" y="245.89" width="2" height="2.5"/>
+      </g>
+      <polyline class="cls-2" points="150.35 48.9 150.35 58.84 139.73 58.84"/>
+      <text class="cls-5" transform="translate(80.56 44.28)"><tspan x="0" y="0">4m</tspan></text>
+      <text class="cls-5" transform="translate(125.6 16.77)"><tspan x="0" y="0">18m</tspan></text>
+      <text class="cls-5" transform="translate(176.9 44.28)"><tspan x="0" y="0">4m</tspan></text>
+      <text class="cls-5" transform="translate(123.72 92.46)"><tspan x="0" y="0">20m</tspan></text>
+      <g>
+        <line class="cls-1" x1="76.56" y1="26.84" x2="76.56"/>
+        <line class="cls-1" x1="76.56" y1="13.42" x2="112.8" y2="13.42"/>
+      </g>
+      <g>
+        <line class="cls-1" x1="202.9" y1="26.84" x2="202.9"/>
+        <line class="cls-1" x1="202.9" y1="13.42" x2="166.66" y2="13.42"/>
+      </g>
+      <text class="cls-5" transform="translate(128.95 270.99)"><tspan x="0" y="0">30m</tspan></text>
+      <g>
+        <line class="cls-1" x1="1" y1="281.06" x2="1" y2="254.21"/>
+        <line class="cls-1" x1="1" y1="267.63" x2="87.24" y2="267.63"/>
+      </g>
+      <g>
+        <line class="cls-1" x1="278.46" y1="281.06" x2="278.46" y2="254.21"/>
+        <line class="cls-1" x1="278.46" y1="267.63" x2="192.22" y2="267.63"/>
+      </g>
+    </g>
+  </g>
+</svg>

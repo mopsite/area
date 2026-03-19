@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 239.68">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #29abe2;
+      }
+
+      .cls-4 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <path class="cls-2" d="M107.3,107.3c58.71,0,106.3,47.59,106.3,106.3V1l-106.3,106.3Z"/>
+      <path class="cls-2" d="M107.3,107.3C48.59,107.3,1,154.89,1,213.6l106.3-106.3h0Z"/>
+      <path class="cls-1" d="M107.3,107.3L1,213.6h212.6c0-58.71-47.59-106.3-106.3-106.3Z"/>
+      <text class="cls-4" transform="translate(81.44 234.06)"><tspan x="0" y="0">10cm</tspan></text>
+      <text class="cls-4" transform="translate(219.44 121.14)"><tspan x="0" y="0">10cm</tspan></text>
+      <polyline class="cls-3" points="212.9 201.39 200.39 201.39 200.39 213.6"/>
+    </g>
+  </g>
+</svg>

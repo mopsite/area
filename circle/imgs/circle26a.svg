@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 239.68">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ff601b;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-width: 2px;
+      }
+
+      .cls-2, .cls-3, .cls-6 {
+        stroke: #000;
+      }
+
+      .cls-3 {
+        fill: #29abe2;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 7;
+      }
+
+      .cls-4, .cls-5 {
+        stroke: #ff601b;
+      }
+
+      .cls-4, .cls-5, .cls-6 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-7 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <path class="cls-3" d="M107.3,107.3c58.71,0,106.3,47.59,106.3,106.3V1l-106.3,106.3Z"/>
+      <path class="cls-3" d="M107.3,107.3C48.59,107.3,1,154.89,1,213.6l106.3-106.3h0Z"/>
+      <path class="cls-2" d="M107.3,107.3L1,213.6h212.6c0-58.71-47.59-106.3-106.3-106.3Z"/>
+      <text class="cls-7" transform="translate(81.44 234.06)"><tspan x="0" y="0">10cm</tspan></text>
+      <text class="cls-7" transform="translate(219.44 121.14)"><tspan x="0" y="0">10cm</tspan></text>
+      <line class="cls-4" x1="107.3" y1="107.3" x2="213.6" y2="213.6"/>
+      <g>
+        <path class="cls-5" d="M153.98,135.96c-12.78-9.23-29.45-14.82-47.68-14.82-22.97,0-43.45,8.87-56.81,22.72"/>
+        <path class="cls-1" d="M163.11,143.85c-2.97-5.28-6.02-12.58-6.89-18.31l-3.53,9.48-8.77,5.03c5.79-.08,13.49,1.74,19.19,3.8Z"/>
+      </g>
+      <polyline class="cls-6" points="213.6 201.39 201.09 201.39 201.09 213.6"/>
+    </g>
+  </g>
+</svg>

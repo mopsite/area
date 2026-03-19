@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 258.12 285.66">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-3 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-2" points="244.83 22.07 164.25 102.65 121.76 22.07 244.83 22.07"/>
+      <polygon class="cls-2" points="244.83 255.49 183.3 138.78 244.83 22.07 244.83 255.49"/>
+      <polygon class="cls-2" points="121.76 22.07 164.25 102.65 11.41 255.49 11.41 22.07 121.76 22.07"/>
+      <polygon class="cls-2" points="244.83 255.49 183.3 138.78 11.41 255.49 244.83 255.49"/>
+      <polygon class="cls-3" points="244.83 22.07 183.3 138.78 164.25 102.65 244.83 22.07"/>
+      <polygon class="cls-3" points="11.41 255.49 183.3 138.78 164.25 102.65 11.41 255.49"/>
+      <text class="cls-1" transform="translate(0 18.19)"><tspan x="0" y="0">A</tspan></text>
+      <text class="cls-1" transform="translate(6.17 274.03)"><tspan x="0" y="0">B</tspan></text>
+      <text class="cls-1" transform="translate(239.85 272.86)"><tspan x="0" y="0">C</tspan></text>
+      <text class="cls-1" transform="translate(241.71 18.19)"><tspan x="0" y="0">D</tspan></text>
+      <text class="cls-1" transform="translate(114.61 17.19)"><tspan x="0" y="0">E</tspan></text>
+      <text class="cls-1" transform="translate(173.15 166.11)"><tspan x="0" y="0">P</tspan></text>
+      <text class="cls-1" transform="translate(105 280.03)"><tspan x="0" y="0">40cm</tspan></text>
+    </g>
+  </g>
+</svg>

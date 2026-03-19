@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 366.83 262.01">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 20px;
+      }
+
+      .cls-1, .cls-2 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+      }
+
+      .cls-2 {
+        font-size: 25px;
+      }
+
+      .cls-3 {
+        fill: #fff;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #000;
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-4 {
+        fill: #29abe2;
+      }
+
+      .cls-5 {
+        fill: none;
+        stroke: #ff601b;
+        stroke-dasharray: 4.99 4.99;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <polygon class="cls-3" points="53.5 1 53.5 91.11 175.34 91.11 53.5 1"/>
+      <polygon class="cls-3" points="175.34 91.11 175.34 231.99 365.83 231.99 175.34 91.11"/>
+      <rect class="cls-4" x="53.5" y="91.11" width="121.84" height="140.88"/>
+      <text class="cls-1" transform="translate(239.25 256.38)"><tspan x="0" y="0">4cm</tspan></text>
+      <text class="cls-1" transform="translate(0 60.14)"><tspan x="0" y="0">2cm</tspan></text>
+      <polyline class="cls-5" points="53.5 1 365.83 1 365.83 231.99"/>
+      <line class="cls-5" x1="175.34" y1="91.11" x2="365.83" y2="91.11"/>
+      <line class="cls-5" x1="175.34" y1="91.11" x2="175.34" y2="1"/>
+      <text class="cls-2" transform="translate(76.4 72.97)"><tspan x="0" y="0">①</tspan></text>
+      <text class="cls-2" transform="translate(126.08 43.41)"><tspan x="0" y="0">②</tspan></text>
+      <text class="cls-2" transform="translate(221.83 188.93)"><tspan x="0" y="0">③</tspan></text>
+      <text class="cls-2" transform="translate(291.44 147.08)"><tspan x="0" y="0">④</tspan></text>
+      <text class="cls-2" transform="translate(95.81 161.15)"><tspan x="0" y="0">⑤</tspan></text>
+      <text class="cls-2" transform="translate(266.74 51.68)"><tspan x="0" y="0">⑥</tspan></text>
+    </g>
+  </g>
+</svg>

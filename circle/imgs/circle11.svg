@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 221.88 221.88">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 24.04px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #000;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-3 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <g>
+        <path class="cls-3" d="M1,110.94h0C1,50.22,50.22,1,110.94,1h0c60.72,0,109.94,49.22,109.94,109.94h0s-219.88,0-219.88,0Z"/>
+        <path class="cls-2" d="M1,110.94h0c0-30.36,24.61-54.97,54.97-54.97h0c30.36,0,54.97,24.61,54.97,54.97h0s-109.94,0-109.94,0Z"/>
+      </g>
+      <g>
+        <path class="cls-3" d="M1,110.94h0c0,60.72,49.22,109.94,109.94,109.94h0c60.72,0,109.94-49.22,109.94-109.94h0s-219.88,0-219.88,0Z"/>
+        <path class="cls-2" d="M110.94,110.94h0c0,30.36,24.61,54.97,54.97,54.97h0c30.36,0,54.97-24.61,54.97-54.97h0s-109.94,0-109.94,0Z"/>
+      </g>
+      <text class="cls-1" transform="translate(28.87 105.93)"><tspan x="0" y="0">4cm</tspan></text>
+      <text class="cls-1" transform="translate(139.6 133.45)"><tspan x="0" y="0">4cm</tspan></text>
+    </g>
+  </g>
+</svg>

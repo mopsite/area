@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342.26 250.66">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #ff601b;
+        opacity: .5;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke-width: 2px;
+      }
+
+      .cls-2, .cls-4, .cls-5 {
+        stroke: #000;
+        stroke-linejoin: round;
+      }
+
+      .cls-6 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #ff601b;
+        stroke-dasharray: 4.99 4.99;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <g>
+        <rect class="cls-4" x="1" y="23.37" width="199.48" height="199.48"/>
+        <rect class="cls-4" x="200.48" y="23.37" width="140.78" height="140.78"/>
+        <text class="cls-6" transform="translate(77.65 245.03)"><tspan x="0" y="0">10cm</tspan></text>
+        <text class="cls-6" transform="translate(248.76 17.19)"><tspan x="0" y="0">6cm</tspan></text>
+        <polygon class="cls-5" points="200.48 23.37 1 23.37 1 222.86 200.48 188.44 200.48 23.37"/>
+        <polygon class="cls-5" points="341.26 164.15 200.48 188.44 200.48 164.15 341.26 164.15"/>
+        <polygon class="cls-5" points="200.48 23.37 341.26 164.15 200.48 164.15 200.48 23.37"/>
+        <polyline class="cls-3" points="341.26 164.15 341.26 222.86 200.48 222.86"/>
+        <polygon class="cls-2" points="200.48 23.37 341.26 23.37 341.26 164.15 200.48 23.37"/>
+        <polygon class="cls-1" points="1 222.86 341.26 164.15 341.26 222.86 1 222.86"/>
+      </g>
+      <text class="cls-6" transform="translate(297.3 83.82)"><tspan x="0" y="0">①</tspan></text>
+      <text class="cls-6" transform="translate(193.08 212.15)"><tspan x="0" y="0">②</tspan></text>
+    </g>
+  </g>
+</svg>

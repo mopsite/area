@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 259.14 259.14">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #ff601b;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #000;
+      }
+
+      .cls-3 {
+        fill: #29abe2;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <rect class="cls-3" x="1" y="1" width="257.14" height="257.14"/>
+      <rect class="cls-2" x="63.4" y="63.4" width="132.33" height="132.33"/>
+      <rect class="cls-1" x="1" y="1" width="62.4" height="62.4"/>
+      <rect class="cls-1" x="1" y="195.73" width="62.4" height="62.4"/>
+      <rect class="cls-1" x="63.4" y="1" width="132.33" height="62.4"/>
+      <rect class="cls-1" x="63.4" y="195.73" width="132.33" height="62.4"/>
+      <rect class="cls-1" x="195.73" y="1" width="62.4" height="62.4"/>
+      <rect class="cls-1" x="195.73" y="195.73" width="62.4" height="62.4"/>
+      <rect class="cls-1" x="195.73" y="63.4" width="62.4" height="132.33"/>
+      <rect class="cls-1" x="1" y="63.4" width="62.4" height="132.33"/>
+    </g>
+  </g>
+</svg>

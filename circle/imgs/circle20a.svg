@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_2" data-name="图层 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 309.43 272.57">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #ff601b;
+        opacity: .5;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke-width: 2px;
+      }
+
+      .cls-2, .cls-3, .cls-5, .cls-6 {
+        stroke: #000;
+        stroke-linejoin: round;
+      }
+
+      .cls-3, .cls-4 {
+        fill: none;
+      }
+
+      .cls-4 {
+        stroke: #ff601b;
+        stroke-dasharray: 7;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-7 {
+        font-family: FZLTZHK--GBK1-0, 'Lantinghei SC';
+        font-size: 20px;
+      }
+
+      .cls-8, .cls-6 {
+        fill: #29abe2;
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="_图层_1-2" data-name="图层 1">
+    <g>
+      <path class="cls-1" d="M186.04,123.4l122.4,122.4c0-67.6-54.8-122.4-122.4-122.4Z"/>
+      <path class="cls-3" d="M186.04,123.4l122.4,122.4c0-67.6-54.8-122.4-122.4-122.4Z"/>
+      <path class="cls-6" d="M63.64,1l122.4,122.4C186.04,55.8,131.24,1,63.64,1Z"/>
+      <path class="cls-5" d="M186.04,123.4c0,67.6-54.8,122.4-122.4,122.4h244.79l-122.4-122.4Z"/>
+      <path class="cls-5" d="M186.04,123.4L63.64,1v244.79c0-67.6,54.8-122.4,122.4-122.4Z"/>
+      <g>
+        <path class="cls-2" d="M63.64,245.79l122.4-122.4c-67.6,0-122.4,54.8-122.4,122.4Z"/>
+        <path class="cls-8" d="M63.64,245.79c67.6,0,122.4-54.8,122.4-122.4l-122.4,122.4Z"/>
+      </g>
+      <text class="cls-7" transform="translate(167.63 266.94)"><tspan x="0" y="0">10cm</tspan></text>
+      <text class="cls-7" transform="translate(0 129.18)"><tspan x="0" y="0">10cm</tspan></text>
+      <line class="cls-4" x1="186.04" y1="123.4" x2="63.64" y2="245.79"/>
+    </g>
+  </g>
+</svg>
